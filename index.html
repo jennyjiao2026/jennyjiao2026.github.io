@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -28,6 +27,26 @@
             margin: 0 auto;
             padding: 40px 24px;
         }
+
+        .nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 32px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+        .nav a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 6px;
+            background: var(--badge-bg);
+            transition: background 0.2s;
+        }
+        .nav a:hover { background: #d6e4ff; }
 
         .header {
             display: flex;
@@ -76,6 +95,100 @@
             display: inline-block;
         }
 
+        .section-spacer { margin-top: 48px; }
+
+        .exp-item {
+            margin-bottom: 28px;
+            padding: 20px;
+            border-radius: 8px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+        }
+        .exp-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 4px; flex-wrap: wrap; }
+        .exp-company { font-size: 16px; font-weight: 700; color: var(--text); }
+        .exp-dates { font-size: 13px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+        .exp-role { font-size: 14px; color: var(--accent); font-weight: 600; margin-bottom: 8px; }
+        .exp-bullets { list-style: disc; padding-left: 20px; }
+        .exp-bullets li { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+        .exp-bullets li strong { color: var(--text); }
+
+        .edu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 12px 16px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            flex-wrap: wrap;
+        }
+        .edu-degree { font-size: 14px; font-weight: 600; color: var(--text); }
+        .edu-school { font-size: 13px; color: var(--muted); }
+        .edu-year { font-size: 13px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+        }
+        .skill-card {
+            padding: 16px;
+            border-radius: 8px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+        }
+        .skill-card h3 { font-size: 13px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+        .skill-card ul { list-style: none; }
+        .skill-card li { font-size: 13px; color: var(--muted); margin-bottom: 3px; }
+
+        .teach-item {
+            padding: 12px 16px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+        }
+        .teach-school { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+        .teach-courses { font-size: 13px; color: var(--muted); }
+
+        .award-item {
+            display: flex;
+            gap: 12px;
+            align-items: baseline;
+            padding: 8px 16px;
+            margin-bottom: 6px;
+            border-radius: 6px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+        }
+        .award-year { font-size: 12px; font-weight: 700; color: var(--accent); white-space: nowrap; min-width: 50px; }
+        .award-text { font-size: 13px; color: var(--muted); }
+
+        .mentee-item {
+            padding: 12px 16px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+        }
+        .mentee-name { font-size: 14px; font-weight: 600; color: var(--text); }
+        .mentee-role { font-size: 13px; color: var(--muted); }
+        .mentee-now { font-size: 12px; color: var(--accent); font-style: italic; }
+
+        .talk-item {
+            display: flex;
+            gap: 12px;
+            align-items: baseline;
+            padding: 8px 16px;
+            margin-bottom: 6px;
+            border-radius: 6px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+        }
+        .talk-year { font-size: 12px; font-weight: 700; color: var(--accent); white-space: nowrap; min-width: 50px; }
+        .talk-text { font-size: 13px; color: var(--muted); }
+
         .pub-list { list-style: none; }
 
         .pub-item {
@@ -108,7 +221,6 @@
         }
 
         .pub-badge.ft50 { background: #fef3c7; color: #92400e; }
-        .pub-badge.conf { background: #f0fff4; color: #276749; }
         .pub-badge.proc { background: #fff5f5; color: #9b2c2c; }
 
         .pub-content { flex: 1; }
@@ -144,7 +256,6 @@
             background: var(--card-bg);
             border: 1px solid var(--border);
         }
-
         .conf-title { font-size: 14px; font-weight: 600; margin-bottom: 3px; color: var(--text); }
         .conf-authors { font-size: 13px; color: var(--muted); margin-bottom: 3px; }
         .conf-authors .me { font-weight: 700; color: var(--text); }
@@ -164,26 +275,45 @@
             .header { flex-direction: column; align-items: center; text-align: center; }
             .pub-item { flex-direction: column; gap: 8px; }
             .pub-badge { width: fit-content; padding: 4px 12px; }
+            .exp-header { flex-direction: column; }
+            .edu-item { flex-direction: column; }
         }
     </style>
 </head>
 <body>
 
-    <div class="header">
+    <div class="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#publications">Publications</a>
+        <a href="#proceedings">Proceedings</a>
+        <a href="#conferences">Conferences</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#mentoring">Mentoring</a>
+        <a href="#talks">Invited Talks</a>
+        <a href="#awards">Awards</a>
+    </div>
+
+    <div class="header" id="about">
         <div class="profile-pic">
-            <!-- Replace with: <img src="profile.jpg" class="profile-pic" alt="Jenny Jiao"> -->
             Your Photo
         </div>
         <div class="bio">
             <h1>Jinfeng (Jenny) Jiao</h1>
-            <div class="subtitle">Ph.D. in Marketing &bull; Consumer Behavior &bull; Decision Making</div>
+            <div class="subtitle">Applied Science Leader &bull; Measurement &bull; AI-Driven Analytics</div>
             <p>
-                I am a researcher with expertise in consumer behavior, decision making, and marketing.
-                I received my Ph.D. in Marketing from the University of Iowa. My research examines how
-                emotions (pride, loneliness), goals, and social contexts shape consumer decisions &mdash;
-                spanning indulgence, moral behavior, brand experiences, and financial decision-making.
-                I founded and directed the Consumer Decision Making Lab at Binghamton University,
-                mentoring 150+ lab members across 23+ concurrent research projects.
+                Applied science leader and measurement executive with 15+ years of experience
+                building causal, privacy-aware measurement systems and AI-driven analytics for
+                global digital platforms. Deep expertise in incrementality testing, attribution
+                and calibration, experimentation, and meta-analysis, with a strong track record
+                translating complex signals into advertiser-facing insights. At Amazon, led
+                high-impact initiatives including global measurement for compatibility and ads
+                across 7 marketplaces and 3M+ products, large-scale campaign and brand measurement,
+                and science-driven product strategy. Proven leader of cross-functional teams
+                spanning science, engineering, product, and business, with strong executive
+                communication and 50+ peer-reviewed publications.
             </p>
             <div class="social-links">
                 <a href="https://scholar.google.com/citations?user=aHYXWtAAAAAJ&hl=en">Google Scholar</a>
@@ -193,9 +323,180 @@
         </div>
     </div>
 
-    <!-- ============================================================ -->
-    <!-- JOURNAL ARTICLES -->
-    <!-- ============================================================ -->
+    <div id="experience" class="section-title">Experience</div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <div class="exp-company">Amazon &mdash; Seattle, WA</div>
+            <div class="exp-dates">Dec 2023 &ndash; Present</div>
+        </div>
+        <div class="exp-role">Senior Applied Scientist, Fashion and Fitness (F2) Tech</div>
+        <ul class="exp-bullets">
+            <li>Lead global measurement and compatibility science across <strong>7 marketplaces and 3M+ products</strong>, building end-to-end systems spanning data generation, model development, validation, and business impact</li>
+            <li>Science lead for a <strong>30+ cross-functional organization</strong> across science, engineering, and product</li>
+            <li>Led AI-driven migration for compatibility data generation across 180 product-type pairs, achieving <strong>95.3% precision and 88.9% recall</strong></li>
+            <li>Designed and executed large-scale A/B and incrementality experiments delivering <strong>$370M+ in operational profit lift</strong></li>
+            <li>Co-authored VP-approved PRFAQs for LLM + Random Forest model with projected impact of <strong>reducing 645K returns and up to $398M in profit improvement</strong></li>
+            <li>Scaled GenAI adoption from <strong>24% &rarr; 87.6%</strong> across 400+ engineers</li>
+        </ul>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <div class="exp-company">Amazon &mdash; Seattle, WA</div>
+            <div class="exp-dates">Nov 2022 &ndash; Dec 2023</div>
+        </div>
+        <div class="exp-role">Senior Research Scientist, XCM Global Insights</div>
+        <ul class="exp-bullets">
+            <li>Initiated and led <strong>Project Umbrella</strong>, a scalable causal measurement framework decomposing brand measurement into seven drivers</li>
+            <li>Led Amazon&rsquo;s first large-scale advertising intelligence and meta-analysis program, analyzing <strong>600+ ads across 11 locales</strong></li>
+            <li>Built scalable ML and meta-analysis workflows evaluating <strong>50+ creative features and 12 effectiveness metrics</strong></li>
+            <li>Delivered executive-facing insights across <strong>300+ campaigns</strong>, influencing creative strategy and media allocation</li>
+        </ul>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <div class="exp-company">Amazon &mdash; Seattle, WA</div>
+            <div class="exp-dates">May 2021 &ndash; Nov 2022</div>
+        </div>
+        <div class="exp-role">Senior Global Consumer Insights Manager, XCM Global Insights</div>
+        <ul class="exp-bullets">
+            <li>Led measurement for Amazon owned-and-operated marketing campaigns across the <strong>U.S. and EU5</strong></li>
+            <li>Provided methodological leadership across <strong>170+ experiments (Weblab)</strong></li>
+            <li>Created Quarterly Campaign Performance Review (QCPR), a scalable meta-analysis framework covering <strong>500+ ads across 165 experiments</strong></li>
+        </ul>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <div class="exp-company">Discover Financial Services &mdash; Chicago, IL</div>
+            <div class="exp-dates">Mar 2021 &ndash; May 2021</div>
+        </div>
+        <div class="exp-role">Senior Principal, Behavioral Insights</div>
+        <ul class="exp-bullets">
+            <li>Led <strong>5+ behavioral science initiatives</strong> to improve customer behavior and engagement outcomes</li>
+            <li>Evaluated advanced analytics from internal and external partners and translated results into business recommendations</li>
+        </ul>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <div class="exp-company">Accolade &mdash; Seattle, WA</div>
+            <div class="exp-dates">Nov 2019 &ndash; Mar 2021</div>
+        </div>
+        <div class="exp-role">Senior Behavioral Scientist</div>
+        <ul class="exp-bullets">
+            <li>Hired as the <strong>first chief scientist</strong> to build the experimentation program for health care member engagement</li>
+            <li>Designed and ran <strong>31+ experiments and A/B tests</strong> that increased email open rates by <strong>60%</strong> and click-through rates by <strong>251%</strong></li>
+            <li>Created standardized reporting workflows and delivered research-based recommendations to <strong>20+ B2B customers</strong></li>
+        </ul>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <div class="exp-company">Binghamton University &mdash; Binghamton, NY</div>
+            <div class="exp-dates">Aug 2015 &ndash; May 2021</div>
+        </div>
+        <div class="exp-role">Assistant Professor of Marketing</div>
+        <ul class="exp-bullets">
+            <li>Led <strong>23+ research projects</strong> in advertising, consumer behavior, and marketing science</li>
+            <li>Taught digital marketing, consumer behavior, and marketing analytics to <strong>800+ students</strong></li>
+            <li>Founded and led the <strong>Consumer Decision Making Lab</strong>, mentoring <strong>150+ students and researchers</strong></li>
+            <li>Published <strong>50+ peer-reviewed papers</strong> including FT50 journals</li>
+        </ul>
+    </div>
+
+    <div class="section-spacer" id="education"></div>
+    <div class="section-title">Education</div>
+
+    <div class="edu-item">
+        <div>
+            <div class="edu-degree">Ph.D., Marketing</div>
+            <div class="edu-school">University of Iowa &bull; Advisors: Cathy Cole and Gary Gaeth</div>
+        </div>
+        <div class="edu-year">2015</div>
+    </div>
+
+    <div class="edu-item">
+        <div>
+            <div class="edu-degree">M.S., Marketing</div>
+            <div class="edu-school">Virginia Tech</div>
+        </div>
+        <div class="edu-year">2010</div>
+    </div>
+
+    <div class="edu-item">
+        <div>
+            <div class="edu-degree">M.A., Political Science</div>
+            <div class="edu-school">Virginia Tech</div>
+        </div>
+        <div class="edu-year">2008</div>
+    </div>
+
+    <div class="edu-item">
+        <div>
+            <div class="edu-degree">B.A., International Politics &amp; Economics</div>
+            <div class="edu-school">University of International Relations, Beijing</div>
+        </div>
+        <div class="edu-year">2006</div>
+    </div>
+
+    <div class="section-spacer" id="skills"></div>
+    <div class="section-title">Core Strengths</div>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Measurement Science</h3>
+            <ul>
+                <li>Causal inference</li>
+                <li>Incrementality &amp; lift studies</li>
+                <li>Attribution &amp; calibration</li>
+                <li>Brand / ads measurement</li>
+            </ul>
+        </div>
+        <div class="skill-card">
+            <h3>Experimentation</h3>
+            <ul>
+                <li>A/B testing</li>
+                <li>Quasi-experiments</li>
+                <li>Meta-analysis</li>
+                <li>Experiment design governance</li>
+            </ul>
+        </div>
+        <div class="skill-card">
+            <h3>Modeling &amp; AI</h3>
+            <ul>
+                <li>LLMs &amp; ML</li>
+                <li>Time-series / econometrics</li>
+                <li>Predictive modeling</li>
+                <li>Privacy-aware measurement</li>
+            </ul>
+        </div>
+        <div class="skill-card">
+            <h3>Leadership</h3>
+            <ul>
+                <li>Director-level influence</li>
+                <li>30+ cross-functional teams</li>
+                <li>VP-ready storytelling</li>
+                <li>Scientific rigor &amp; mentoring</li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="margin-top: 16px;">
+        <div class="skill-card">
+            <h3>Technical Tools</h3>
+            <ul>
+                <li>Python, R, SAS, SPSS</li>
+                <li>LLMs (RAG, fine-tuning, evaluation)</li>
+                <li>Survey platforms, large-scale data annotation workflows</li>
+                <li>Multivariate statistics, econometrics, ML modeling</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section-spacer" id="publications"></div>
     <div class="section-title">Journal Articles</div>
 
     <ul class="pub-list">
@@ -356,10 +657,7 @@
 
     </ul>
 
-    <!-- ============================================================ -->
-    <!-- PUBLICATIONS IN PROCEEDINGS -->
-    <!-- ============================================================ -->
-    <div style="margin-top: 48px;"></div>
+    <div class="section-spacer" id="proceedings"></div>
     <div class="section-title">Publications in Proceedings</div>
 
     <ul class="pub-list">
@@ -371,7 +669,7 @@
             <div class="pub-content">
                 <div class="pub-title">Loneliness and Moral Identity</div>
                 <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
-                <div class="pub-venue">AP - Asia-Pacific Advances in Consumer Research Volume 11, eds. Echo Wen Wan and Meng Zhang, Duluth, MN: Association for Consumer Research, Pages: 161&ndash;162</div>
+                <div class="pub-venue">AP - Asia-Pacific Advances in Consumer Research Volume 11, eds. Echo Wen Wan and Meng Zhang, Pages: 161&ndash;162</div>
                 <div class="pub-meta"><span>2015</span></div>
             </div>
         </li>
@@ -381,7 +679,7 @@
             <div class="pub-content">
                 <div class="pub-title">Continue Or Give Up? How Publicity and Self-Monitoring Influence Goal Persistence</div>
                 <div class="pub-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Yael Zemack-Rugar</div>
-                <div class="pub-venue">NA - Advances in Consumer Research Volume 43, eds. Kristin Diehl and Carolyn Yoon, Duluth, MN: Association for Consumer Research, Pages: 578&ndash;579</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 43, eds. Kristin Diehl and Carolyn Yoon, Pages: 578&ndash;579</div>
                 <div class="pub-meta"><span>2015</span></div>
             </div>
         </li>
@@ -391,7 +689,7 @@
             <div class="pub-content">
                 <div class="pub-title">The Effects of Materialism on Economic Motivation and Subjective Well-being</div>
                 <div class="pub-authors">M. Joseph Sirgy, <span class="me">Jinfeng Jiao</span>, Dong-Jin Lee, Grace Yu, and Eda Gurel-Atay</div>
-                <div class="pub-venue">Proceedings of the 40th Annual Macromarketing Conference, edited by Clifford Shultz II, Raymond Benton, and Olga Kravets, pp. 744&ndash;764. Chicago: Marketing Society</div>
+                <div class="pub-venue">Proceedings of the 40th Annual Macromarketing Conference, pp. 744&ndash;764</div>
                 <div class="pub-meta"><span>2015</span></div>
             </div>
         </li>
@@ -403,7 +701,7 @@
             <div class="pub-content">
                 <div class="pub-title">Pride and Licensing Effects: When Being Good Gives Us Permission to Be a Little Bad</div>
                 <div class="pub-authors"><span class="me">Jinfeng Jiao</span>, Gary Gaeth, and Cathy Cole</div>
-                <div class="pub-venue">NA - Advances in Consumer Research Volume 42, eds. June Cotte and Stacy Wood, Duluth, MN: Association for Consumer Research, Pages: 533&ndash;534</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 42, eds. June Cotte and Stacy Wood, Pages: 533&ndash;534</div>
                 <div class="pub-meta"><span>2014</span></div>
             </div>
         </li>
@@ -415,7 +713,7 @@
             <div class="pub-content">
                 <div class="pub-title">Loneliness and Moral Judgment (Does Loneliness Make Moral Judgment More Permissible?)</div>
                 <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
-                <div class="pub-venue">NA - Advances in Consumer Research Volume 41, eds. Simona Botti and Aparna Labroo, Duluth, MN: Association for Consumer Research</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 41, eds. Simona Botti and Aparna Labroo</div>
                 <div class="pub-meta"><span>2013</span></div>
             </div>
         </li>
@@ -427,17 +725,14 @@
             <div class="pub-content">
                 <div class="pub-title">The Relationship Between Brand Personality and Self Construal</div>
                 <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Irwin Levin</div>
-                <div class="pub-venue">NA - Advances in Consumer Research Volume 39, eds. Rohini Ahluwalia, Tanya L. Chartrand, and Rebecca K. Ratner, Duluth, MN: Association for Consumer Research, Pages: 829&ndash;831</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 39, eds. Rohini Ahluwalia, Tanya L. Chartrand, and Rebecca K. Ratner, Pages: 829&ndash;831</div>
                 <div class="pub-meta"><span>2011</span></div>
             </div>
         </li>
 
     </ul>
 
-    <!-- ============================================================ -->
-    <!-- CONFERENCE PRESENTATIONS -->
-    <!-- ============================================================ -->
-    <div style="margin-top: 48px;"></div>
+    <div class="section-spacer" id="conferences"></div>
     <div class="section-title">Conference Presentations</div>
 
     <ul class="pub-list">
@@ -693,10 +988,89 @@
 
     </ul>
 
+    <div class="section-spacer" id="teaching"></div>
+    <div class="section-title">Teaching</div>
+
+    <div class="teach-item">
+        <div class="teach-school">Binghamton University</div>
+        <div class="teach-courses">Social Media Marketing / Digital Marketing (Undergraduate &amp; MBA) &bull; Current Topics in Marketing (Ph.D.) &bull; Consumer Behavior (Undergraduate &amp; MBA)</div>
+    </div>
+
+    <div class="teach-item">
+        <div class="teach-school">University of Iowa</div>
+        <div class="teach-courses">Introduction to Marketing Strategy &bull; Guest Lectures: International Marketing, MKTG Institute Field Studies, Advertising &amp; Public Relations</div>
+    </div>
+
+    <div class="teach-item">
+        <div class="teach-school">Virginia Tech</div>
+        <div class="teach-courses">Marketing Research</div>
+    </div>
+
+    <div class="section-spacer" id="mentoring"></div>
+    <div class="section-title">Doctoral Advising</div>
+
+    <div class="mentee-item">
+        <div class="mentee-name">Smaraki Mohanty</div>
+        <div class="mentee-role">Dissertation Committee Chair</div>
+        <div class="mentee-now">Now: Assistant Professor, Elon University</div>
+    </div>
+
+    <div class="mentee-item">
+        <div class="mentee-name">Satadruta Mookherjee</div>
+        <div class="mentee-role">Dissertation Committee Member, Marketing</div>
+        <div class="mentee-now">Now: Assistant Professor, NEOMA Business School</div>
+    </div>
+
+    <div class="mentee-item">
+        <div class="mentee-name">Sirajul A. Shibly</div>
+        <div class="mentee-role">Dissertation Committee Member, Marketing</div>
+        <div class="mentee-now">Now: Assistant Professor, University of South Carolina Upstate</div>
+    </div>
+
+    <div class="mentee-item">
+        <div class="mentee-name">Azadeh Ahkamiraad</div>
+        <div class="mentee-role">Dissertation Committee Member, Industrial Engineering</div>
+        <div class="mentee-now">Now: Operations Research Scientist, Norfolk Southern Corporation</div>
+    </div>
+
+    <div class="section-spacer" id="talks"></div>
+    <div class="section-title">Invited Talks</div>
+
+    <div class="talk-item"><div class="talk-year">2025</div><div class="talk-text">University of Notre Dame, IN</div></div>
+    <div class="talk-item"><div class="talk-year">2021</div><div class="talk-text">University of Washington at Bothell, WA</div></div>
+    <div class="talk-item"><div class="talk-year">2019</div><div class="talk-text">California State University, Bakersfield, CA</div></div>
+    <div class="talk-item"><div class="talk-year">2019</div><div class="talk-text">Florida Gulf Coast University, Fort Myers, FL</div></div>
+    <div class="talk-item"><div class="talk-year">2018</div><div class="talk-text">University of New Mexico, Albuquerque, NM</div></div>
+    <div class="talk-item"><div class="talk-year">2015</div><div class="talk-text">University of Iowa, Iowa City, IA</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">Binghamton University, Binghamton, NY</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">University of Louisville, Louisville, KY</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">Miami University, Miami, OH</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">Longwood University, Longwood, VA</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">Whitworth University, Spokane, WA</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">Weber State University, Ogden, UT</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">Murray State University, Murray, KY</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">Robert Mittelstaedt Symposium, Lincoln, NE</div></div>
+    <div class="talk-item"><div class="talk-year">2014</div><div class="talk-text">University of Iowa Social Psychology Seminar, Iowa City, IA</div></div>
+    <div class="talk-item"><div class="talk-year">2013</div><div class="talk-text">James F. Jakobsen Graduate Conference, Iowa City, IA</div></div>
+
+    <div class="section-spacer" id="awards"></div>
+    <div class="section-title">Honors &amp; Awards</div>
+
+    <div class="award-item"><div class="award-year">2020</div><div class="award-text">McNair Scholars Mentor, Binghamton University</div></div>
+    <div class="award-item"><div class="award-year">2017&ndash;20</div><div class="award-text">SOM Dean&rsquo;s Faculty Teaching Honor Roll (4 consecutive years), Binghamton University</div></div>
+    <div class="award-item"><div class="award-year">2018</div><div class="award-text">Summer Scholars and Artists Program, Binghamton University</div></div>
+    <div class="award-item"><div class="award-year">2017&ndash;18</div><div class="award-text">Transdisciplinary Area of Excellence Seed Grant Awards, Binghamton University</div></div>
+    <div class="award-item"><div class="award-year">2014</div><div class="award-text">Graduate College Summer Fellowship, University of Iowa</div></div>
+    <div class="award-item"><div class="award-year">2011&ndash;14</div><div class="award-text">Ponder Summer Fellowship, University of Iowa</div></div>
+    <div class="award-item"><div class="award-year">2014</div><div class="award-text">23rd Robert Mittelstaedt Symposium Presenter, University of Nebraska&ndash;Lincoln</div></div>
+    <div class="award-item"><div class="award-year">2013</div><div class="award-text">43rd Annual Haring Symposium Discussant, Indiana University</div></div>
+    <div class="award-item"><div class="award-year">2010&ndash;15</div><div class="award-text">Graduate Student Fellowship, University of Iowa</div></div>
+    <div class="award-item"><div class="award-year">2008&ndash;10</div><div class="award-text">Graduate Research Assistantship, Virginia Tech</div></div>
+    <div class="award-item"><div class="award-year">2006</div><div class="award-text">Thesis with Honors &amp; Distinguished Undergraduate Student, University of International Relations, Beijing</div></div>
+
     <div class="footer">
         &copy; 2026 Jinfeng (Jenny) Jiao &bull; Built with GitHub Pages
     </div>
 
 </body>
 </html>
-
