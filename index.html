@@ -81,7 +81,7 @@
         .pub-item {
             display: flex;
             gap: 16px;
-            margin-bottom: 24px;
+            margin-bottom: 20px;
             padding: 16px;
             border-radius: 8px;
             background: var(--card-bg);
@@ -90,20 +90,26 @@
 
         .pub-badge {
             flex-shrink: 0;
-            width: 72px;
+            width: 80px;
             height: 32px;
             display: flex;
             align-items: center;
             justify-content: center;
             background: var(--badge-bg);
             color: var(--badge-text);
-            font-size: 11px;
+            font-size: 10px;
             font-weight: 700;
             border-radius: 4px;
             text-transform: uppercase;
             letter-spacing: 0.5px;
             margin-top: 2px;
+            text-align: center;
+            padding: 2px 6px;
         }
+
+        .pub-badge.ft50 { background: #fef3c7; color: #92400e; }
+        .pub-badge.conf { background: #f0fff4; color: #276749; }
+        .pub-badge.proc { background: #fff5f5; color: #9b2c2c; }
 
         .pub-content { flex: 1; }
         .pub-title { font-size: 15px; font-weight: 600; margin-bottom: 4px; color: var(--text); }
@@ -113,12 +119,37 @@
         .pub-meta { font-size: 12px; color: var(--muted); }
         .pub-meta span { margin-right: 12px; }
 
+        .ft50-tag {
+            display: inline-block;
+            background: #fef3c7;
+            color: #92400e;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 1px 6px;
+            border-radius: 3px;
+            margin-left: 4px;
+        }
+
         .year-divider {
             font-size: 18px;
             font-weight: 700;
             color: var(--accent);
             margin: 32px 0 16px 0;
         }
+
+        .conf-item {
+            margin-bottom: 14px;
+            padding: 12px 16px;
+            border-radius: 8px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+        }
+
+        .conf-title { font-size: 14px; font-weight: 600; margin-bottom: 3px; color: var(--text); }
+        .conf-authors { font-size: 13px; color: var(--muted); margin-bottom: 3px; }
+        .conf-authors .me { font-weight: 700; color: var(--text); }
+        .conf-venue { font-size: 12px; color: var(--accent); font-style: italic; }
+        .conf-note { font-size: 11px; color: #92400e; font-weight: 600; margin-top: 2px; }
 
         .footer {
             margin-top: 48px;
@@ -138,7 +169,6 @@
 </head>
 <body>
 
-    <!-- HEADER / BIO -->
     <div class="header">
         <div class="profile-pic">
             <!-- Replace with: <img src="profile.jpg" class="profile-pic" alt="Jenny Jiao"> -->
@@ -163,57 +193,44 @@
         </div>
     </div>
 
-    <!-- PUBLICATIONS -->
-    <div class="section-title">Publications</div>
+    <!-- ============================================================ -->
+    <!-- JOURNAL ARTICLES -->
+    <!-- ============================================================ -->
+    <div class="section-title">Journal Articles</div>
 
     <ul class="pub-list">
 
-        <!-- 2025 -->
         <div class="year-divider">2025</div>
 
         <li class="pub-item">
-            <div class="pub-badge">J Consum Mktg</div>
+            <div class="pub-badge">J Advertising</div>
             <div class="pub-content">
-                <div class="pub-title">Trying but Failing: The Role of Time and Money in Enhancing Self-Determination, Increasing Goal Persistence, and Reducing Unhappiness</div>
-                <div class="pub-authors">S Chatterjee, D Gupta, CW Lin, <span class="me">J Jiao</span></div>
-                <div class="pub-venue">Journal of Consumer Marketing, 42(5), 689&ndash;701</div>
+                <div class="pub-title">The Lonely Mind: Unraveling Consumer Reactions to Ads of Ordinary and Extraordinary Experiences</div>
+                <div class="pub-authors">Nuoya Chen, Fang-Chi Lu, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+                <div class="pub-venue">Journal of Advertising</div>
                 <div class="pub-meta"><span>2025</span></div>
             </div>
         </li>
 
         <li class="pub-item">
-            <div class="pub-badge">J Advert</div>
+            <div class="pub-badge">J Consum Mktg</div>
             <div class="pub-content">
-                <div class="pub-title">The Lonely Mind: Unraveling Consumer Reactions to Ads of Ordinary and Extraordinary Experiences</div>
-                <div class="pub-authors">N Chen, FC Lu, <span class="me">J Jiao</span>, X Fan</div>
-                <div class="pub-venue">Journal of Advertising, 1&ndash;20</div>
-                <div class="pub-meta"><span>2025</span> <span>&bull; Cited by 1</span></div>
+                <div class="pub-title">Trying but Failing: When Time Heals by Enhancing Self Determination</div>
+                <div class="pub-authors">Subimal Chatterjee, Chien-Wei Lin, Debjit Gupta, and <span class="me">Jinfeng Jiao</span></div>
+                <div class="pub-venue">Journal of Consumer Marketing</div>
+                <div class="pub-meta"><span>2025</span></div>
             </div>
         </li>
 
-        <!-- 2023 -->
-        <div class="year-divider">2023</div>
-
-        <li class="pub-item">
-            <div class="pub-badge">J Bus Ethics</div>
-            <div class="pub-content">
-                <div class="pub-title">Responses to Ethical Scenarios: The Impact of Trade-Off Salience on Competing Construal Level Effects</div>
-                <div class="pub-authors">NB Amaral, <span class="me">J Jiao</span></div>
-                <div class="pub-venue">Journal of Business Ethics, 183(3), 745&ndash;762</div>
-                <div class="pub-meta"><span>2023</span> <span>&bull; Cited by 10</span></div>
-            </div>
-        </li>
-
-        <!-- 2022 -->
         <div class="year-divider">2022</div>
 
         <li class="pub-item">
             <div class="pub-badge">Eur J Mktg</div>
             <div class="pub-content">
-                <div class="pub-title">The Effects of Authentic and Hubristic Pride on Indulgence</div>
-                <div class="pub-authors"><span class="me">J Jiao</span>, C Cole, G Gaeth</div>
-                <div class="pub-venue">European Journal of Marketing, 56(12), 3249&ndash;3271</div>
-                <div class="pub-meta"><span>2022</span> <span>&bull; Cited by 5</span></div>
+                <div class="pub-title">The Complexity of Pride: Better Understanding of Authentic Pride and the Perplexing Case of Hubristic Pride</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Gary Gaeth</div>
+                <div class="pub-venue">European Journal of Marketing</div>
+                <div class="pub-meta"><span>2022</span></div>
             </div>
         </li>
 
@@ -221,19 +238,41 @@
             <div class="pub-badge">J Consum Behav</div>
             <div class="pub-content">
                 <div class="pub-title">Sincere or Exciting? Brand Personality and Argument Quality on Brand Attitude</div>
-                <div class="pub-authors"><span class="me">J Jiao</span>, IP Levin, GJ Gaeth, S Chatterjee</div>
-                <div class="pub-venue">Journal of Consumer Behaviour, 21(6), 1268&ndash;1279</div>
-                <div class="pub-meta"><span>2022</span> <span>&bull; Cited by 10</span></div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span>, Irwin Levin, Gary Gaeth, and Subimal Chatterjee</div>
+                <div class="pub-venue">Journal of Consumer Behaviour</div>
+                <div class="pub-meta"><span>2022</span></div>
             </div>
         </li>
 
         <li class="pub-item">
             <div class="pub-badge">J Consum Aff</div>
             <div class="pub-content">
-                <div class="pub-title">Deriving Happiness Through Extraordinary or Ordinary Brand Experiences in Times of COVID-19 Threat</div>
-                <div class="pub-authors"><span class="me">J Jiao</span>, FC Lu, N Chen</div>
-                <div class="pub-venue">Journal of Consumer Affairs, 56(3), 1392&ndash;1419</div>
-                <div class="pub-meta"><span>2022</span> <span>&bull; Cited by 9</span></div>
+                <div class="pub-title">Deriving Happiness through Extraordinary or Ordinary Brand Experiences in Times of COVID-19 Threat</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span>, Fang-Chi Lu, and Nuoya Chen</div>
+                <div class="pub-venue">Journal of Consumer Affairs</div>
+                <div class="pub-meta"><span>2022</span></div>
+            </div>
+        </li>
+
+        <div class="year-divider">2021</div>
+
+        <li class="pub-item">
+            <div class="pub-badge ft50">J Bus Ethics</div>
+            <div class="pub-content">
+                <div class="pub-title">Responses to Ethical Scenarios: The Role of Construal Level and the Importance of Trade-off Salience <span class="ft50-tag">FT50</span></div>
+                <div class="pub-authors">Nelson Amaral and <span class="me">Jinfeng Jiao</span></div>
+                <div class="pub-venue">Journal of Business Ethics</div>
+                <div class="pub-meta"><span>2021</span></div>
+            </div>
+        </li>
+
+        <li class="pub-item">
+            <div class="pub-badge">J Bus Res</div>
+            <div class="pub-content">
+                <div class="pub-title">The Shape of Loneliness: The Relationship between Loneliness and Preference for Angular versus Circular Logo and Product Shapes</div>
+                <div class="pub-authors">Nuoya Chen, <span class="me">Jinfeng Jiao</span>, Xiucheng Fan, and Shaobo Li</div>
+                <div class="pub-venue">Journal of Business Research</div>
+                <div class="pub-meta"><span>2021</span></div>
             </div>
         </li>
 
@@ -241,55 +280,31 @@
             <div class="pub-badge">J Res Int Mktg</div>
             <div class="pub-content">
                 <div class="pub-title">Does the Length of a Review Matter in Perceived Helpfulness? The Moderating Role of Product Experience</div>
-                <div class="pub-authors">H Jia, S Shin, <span class="me">J Jiao</span></div>
-                <div class="pub-venue">Journal of Research in Interactive Marketing, 16(2), 221&ndash;236</div>
-                <div class="pub-meta"><span>2022</span> <span>&bull; Cited by 67</span></div>
+                <div class="pub-authors">Han Jia, Sumin Shin, and <span class="me">Jinfeng Jiao</span></div>
+                <div class="pub-venue">Journal of Research in Interactive Marketing</div>
+                <div class="pub-meta"><span>2021</span></div>
             </div>
         </li>
 
-        <!-- 2021 -->
-        <div class="year-divider">2021</div>
-
-        <li class="pub-item">
-            <div class="pub-badge">J Bus Res</div>
-            <div class="pub-content">
-                <div class="pub-title">The Shape of Loneliness: The Relationship Between Loneliness and Consumer Preference for Angular Versus Circular Shapes</div>
-                <div class="pub-authors">N Chen, <span class="me">JJ Jiao</span>, X Fan, SK Li</div>
-                <div class="pub-venue">Journal of Business Research, 136, 612&ndash;629</div>
-                <div class="pub-meta"><span>2021</span> <span>&bull; Cited by 51</span></div>
-            </div>
-        </li>
+        <div class="year-divider">2020</div>
 
         <li class="pub-item">
             <div class="pub-badge">J Retail CS</div>
             <div class="pub-content">
-                <div class="pub-title">To Err Is Human: Tolerate Humans Instead of Machines in Service Failure</div>
-                <div class="pub-authors">N Chen, S Mohanty, <span class="me">J Jiao</span>, X Fan</div>
-                <div class="pub-venue">Journal of Retailing and Consumer Services, 59, 102363</div>
-                <div class="pub-meta"><span>2021</span> <span>&bull; Cited by 119</span></div>
+                <div class="pub-title">To Err Is Human: Tolerate Humans, Instead of Machines in Service Failure</div>
+                <div class="pub-authors">Nuoya Chen, Smaraki Mohanty, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+                <div class="pub-venue">Journal of Retailing and Consumer Services</div>
+                <div class="pub-meta"><span>2020</span></div>
             </div>
         </li>
-
-        <li class="pub-item">
-            <div class="pub-badge">Appl Res QoL</div>
-            <div class="pub-content">
-                <div class="pub-title">The Dual Model of Materialism: Success Versus Happiness Materialism on Present and Future Life Satisfaction</div>
-                <div class="pub-authors">MJ Sirgy, GB Yu, DJ Lee, M Joshanloo, M Bosnjak, <span class="me">J Jiao</span>, A Ekici, ...</div>
-                <div class="pub-venue">Applied Research in Quality of Life, 16(1), 201&ndash;220</div>
-                <div class="pub-meta"><span>2021</span> <span>&bull; Cited by 102</span></div>
-            </div>
-        </li>
-
-        <!-- 2020 -->
-        <div class="year-divider">2020</div>
 
         <li class="pub-item">
             <div class="pub-badge">J Pred Mkts</div>
             <div class="pub-content">
                 <div class="pub-title">Can Investing Diaries Be Hazardous to Your Financial Health?</div>
-                <div class="pub-authors">MC Cipriano, TS Gruca, <span class="me">J Jiao</span></div>
-                <div class="pub-venue">The Journal of Prediction Markets, 14(1), 105&ndash;125</div>
-                <div class="pub-meta"><span>2020</span> <span>&bull; Cited by 2</span></div>
+                <div class="pub-authors">Michael Cipriano, Tomas Gruca, and <span class="me">Jinfeng Jiao</span></div>
+                <div class="pub-venue">The Journal of Prediction Markets</div>
+                <div class="pub-meta"><span>2020</span></div>
             </div>
         </li>
 
@@ -297,110 +312,387 @@
             <div class="pub-badge">J Consum Behav</div>
             <div class="pub-content">
                 <div class="pub-title">The Effects of Goal Publicity and Self-Monitoring on Escalation of Goal Commitment</div>
-                <div class="pub-authors"><span class="me">J Jiao</span>, CA Cole</div>
-                <div class="pub-venue">Journal of Consumer Behaviour, 19(3), 219&ndash;228</div>
-                <div class="pub-meta"><span>2020</span> <span>&bull; Cited by 12</span></div>
-            </div>
-        </li>
-
-        <li class="pub-item">
-            <div class="pub-badge">AMA</div>
-            <div class="pub-content">
-                <div class="pub-title">Mistake Made by Machine: Bias in Service-Failure Where to Error Is Only Human</div>
-                <div class="pub-authors">N Chen, S Mohanty, <span class="me">J Jiao</span>, X Fan</div>
-                <div class="pub-venue">2020 AMA Summer Academic Conference, 969</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Cathy Cole</div>
+                <div class="pub-venue">Journal of Consumer Behaviour</div>
                 <div class="pub-meta"><span>2020</span></div>
             </div>
         </li>
 
-        <!-- 2019 -->
         <div class="year-divider">2019</div>
 
         <li class="pub-item">
-            <div class="pub-badge">Book Ch.</div>
+            <div class="pub-badge">Appl Res QoL</div>
             <div class="pub-content">
-                <div class="pub-title">The Effects of Goal Publicity on Goal Persistence in the Social Media World</div>
-                <div class="pub-authors"><span class="me">Jinfeng (Jenny) Jiao</span> and Catherine Cole</div>
-                <div class="pub-venue">Consumer Psychology in a Social Media World, 139&ndash;160</div>
+                <div class="pub-title">The Dual Model of Materialism: Success versus Happiness Materialism on Present and Future Life Satisfaction</div>
+                <div class="pub-authors">M. Joseph Sirgy, Grace Yu, Dong-Jin Lee, Mohsen Joshanloo, Michael Bosnjak, <span class="me">Jinfeng Jiao</span>, Ahmet Ekici, Eda Gurel Atay, and Stephan Grzeskowiak</div>
+                <div class="pub-venue">Applied Research in Quality of Life</div>
                 <div class="pub-meta"><span>2019</span></div>
             </div>
         </li>
 
-        <!-- 2018 -->
         <div class="year-divider">2018</div>
 
         <li class="pub-item">
-            <div class="pub-badge">J Consum Psych</div>
+            <div class="pub-badge ft50">J Consum Psych</div>
             <div class="pub-content">
-                <div class="pub-title">Can Lonely People Behave Morally? The Joint Influence of Loneliness and Empathy on Moral Identity</div>
-                <div class="pub-authors"><span class="me">J Jiao</span>, J Wang</div>
+                <div class="pub-title">Can Lonely People Behave Morally? The Joint Influence of Loneliness and Empathy on Moral Identity <span class="ft50-tag">FT50</span></div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
                 <div class="pub-venue">Journal of Consumer Psychology</div>
-                <div class="pub-meta"><span>2018</span> <span>&bull; Cited by 50</span></div>
+                <div class="pub-meta"><span>2018</span></div>
             </div>
         </li>
 
-        <!-- 2017 -->
-        <div class="year-divider">2017</div>
-
-        <li class="pub-item">
-            <div class="pub-badge">ACR</div>
-            <div class="pub-content">
-                <div class="pub-title">Fluency Leads to Overconfidence in Decision Making</div>
-                <div class="pub-authors">FC Lu, <span class="me">JJ Jiao</span></div>
-                <div class="pub-venue">ACR North American Advances</div>
-                <div class="pub-meta"><span>2017</span></div>
-            </div>
-        </li>
-
-        <li class="pub-item">
-            <div class="pub-badge">ACR</div>
-            <div class="pub-content">
-                <div class="pub-title">Is It Still Important to Be a Moral Person When You Are Lonely?</div>
-                <div class="pub-authors"><span class="me">JJ Jiao</span>, JA Wang</div>
-                <div class="pub-venue">ACR North American Advances</div>
-                <div class="pub-meta"><span>2017</span></div>
-            </div>
-        </li>
-
-        <li class="pub-item">
-            <div class="pub-badge">ACR</div>
-            <div class="pub-content">
-                <div class="pub-title">Power, Economic Situation and Financial Risk Taking</div>
-                <div class="pub-authors"><span class="me">JJ Jiao</span>, FC Lu</div>
-                <div class="pub-venue">ACR North American Advances</div>
-                <div class="pub-meta"><span>2017</span></div>
-            </div>
-        </li>
-
-        <!-- 2016 -->
-        <div class="year-divider">2016</div>
-
-        <li class="pub-item">
-            <div class="pub-badge">ACR</div>
-            <div class="pub-content">
-                <div class="pub-title">Pride and Dishonesty &mdash; Why Does Authentic Pride Lead to More Dishonesty?</div>
-                <div class="pub-authors"><span class="me">JJ Jiao</span>, C Cole, G Gaeth</div>
-                <div class="pub-venue">Advances in Consumer Research, 44</div>
-                <div class="pub-meta"><span>2016</span></div>
-            </div>
-        </li>
-
-        <!-- 2015 -->
         <div class="year-divider">2015</div>
 
         <li class="pub-item">
             <div class="pub-badge">Book Ch.</div>
             <div class="pub-content">
                 <div class="pub-title">The Effects of Goal Publicity, Feedback and Self-Regulation Effectiveness on Goal Persistence in the Social Media World</div>
-                <div class="pub-authors"><span class="me">Jinfeng (Jenny) Jiao</span> and Catherine Cole</div>
-                <div class="pub-venue">Consumer Psychology in a Social Media World</div>
-                <div class="pub-meta"><span>2015</span> <span>&bull; Cited by 52</span></div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Cathy Cole</div>
+                <div class="pub-venue">Consumer Psychology in a Social Media World; Claudiu Dimofte, Curtis Haugtvedt, and Richard Yalch, editors</div>
+                <div class="pub-meta"><span>2015</span></div>
             </div>
         </li>
 
     </ul>
 
-    <!-- FOOTER -->
+    <!-- ============================================================ -->
+    <!-- PUBLICATIONS IN PROCEEDINGS -->
+    <!-- ============================================================ -->
+    <div style="margin-top: 48px;"></div>
+    <div class="section-title">Publications in Proceedings</div>
+
+    <ul class="pub-list">
+
+        <div class="year-divider">2015</div>
+
+        <li class="pub-item">
+            <div class="pub-badge proc">AP-ACR</div>
+            <div class="pub-content">
+                <div class="pub-title">Loneliness and Moral Identity</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
+                <div class="pub-venue">AP - Asia-Pacific Advances in Consumer Research Volume 11, eds. Echo Wen Wan and Meng Zhang, Duluth, MN: Association for Consumer Research, Pages: 161&ndash;162</div>
+                <div class="pub-meta"><span>2015</span></div>
+            </div>
+        </li>
+
+        <li class="pub-item">
+            <div class="pub-badge proc">ACR</div>
+            <div class="pub-content">
+                <div class="pub-title">Continue Or Give Up? How Publicity and Self-Monitoring Influence Goal Persistence</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Yael Zemack-Rugar</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 43, eds. Kristin Diehl and Carolyn Yoon, Duluth, MN: Association for Consumer Research, Pages: 578&ndash;579</div>
+                <div class="pub-meta"><span>2015</span></div>
+            </div>
+        </li>
+
+        <li class="pub-item">
+            <div class="pub-badge proc">Macromktg</div>
+            <div class="pub-content">
+                <div class="pub-title">The Effects of Materialism on Economic Motivation and Subjective Well-being</div>
+                <div class="pub-authors">M. Joseph Sirgy, <span class="me">Jinfeng Jiao</span>, Dong-Jin Lee, Grace Yu, and Eda Gurel-Atay</div>
+                <div class="pub-venue">Proceedings of the 40th Annual Macromarketing Conference, edited by Clifford Shultz II, Raymond Benton, and Olga Kravets, pp. 744&ndash;764. Chicago: Marketing Society</div>
+                <div class="pub-meta"><span>2015</span></div>
+            </div>
+        </li>
+
+        <div class="year-divider">2014</div>
+
+        <li class="pub-item">
+            <div class="pub-badge proc">ACR</div>
+            <div class="pub-content">
+                <div class="pub-title">Pride and Licensing Effects: When Being Good Gives Us Permission to Be a Little Bad</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span>, Gary Gaeth, and Cathy Cole</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 42, eds. June Cotte and Stacy Wood, Duluth, MN: Association for Consumer Research, Pages: 533&ndash;534</div>
+                <div class="pub-meta"><span>2014</span></div>
+            </div>
+        </li>
+
+        <div class="year-divider">2013</div>
+
+        <li class="pub-item">
+            <div class="pub-badge proc">ACR</div>
+            <div class="pub-content">
+                <div class="pub-title">Loneliness and Moral Judgment (Does Loneliness Make Moral Judgment More Permissible?)</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 41, eds. Simona Botti and Aparna Labroo, Duluth, MN: Association for Consumer Research</div>
+                <div class="pub-meta"><span>2013</span></div>
+            </div>
+        </li>
+
+        <div class="year-divider">2011</div>
+
+        <li class="pub-item">
+            <div class="pub-badge proc">ACR</div>
+            <div class="pub-content">
+                <div class="pub-title">The Relationship Between Brand Personality and Self Construal</div>
+                <div class="pub-authors"><span class="me">Jinfeng Jiao</span> and Irwin Levin</div>
+                <div class="pub-venue">NA - Advances in Consumer Research Volume 39, eds. Rohini Ahluwalia, Tanya L. Chartrand, and Rebecca K. Ratner, Duluth, MN: Association for Consumer Research, Pages: 829&ndash;831</div>
+                <div class="pub-meta"><span>2011</span></div>
+            </div>
+        </li>
+
+    </ul>
+
+    <!-- ============================================================ -->
+    <!-- CONFERENCE PRESENTATIONS -->
+    <!-- ============================================================ -->
+    <div style="margin-top: 48px;"></div>
+    <div class="section-title">Conference Presentations</div>
+
+    <ul class="pub-list">
+
+        <div class="year-divider">2025</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Not All Calories Are Equal: Understanding the Nutrition Facts Label by Intelligible Units</div>
+            <div class="conf-authors">Nuoya Chen, Huixin Deng, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+            <div class="conf-venue">2025 Global Marketing Conference, Hong Kong (July 2025)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Not All Calories Are Equal: Understanding the Nutrition Facts Label by Intelligible Units</div>
+            <div class="conf-authors">Nuoya Chen, Huixin Deng, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), Las Vegas, NV (February 2025)</div>
+        </div>
+
+        <div class="year-divider">2024</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Loneliness, Happiness in Ordinary vs. Extraordinary Experiences</div>
+            <div class="conf-authors">Nuoya Chen, Fang-Chi Lu, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+            <div class="conf-venue">Australia and New Zealand Marketing Academy (ANZMAC), Tasmania, Australia (October 2024)</div>
+        </div>
+
+        <div class="year-divider">2022</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Happiness from Ordinary or Extraordinary Experiences: An Antidote to Loneliness</div>
+            <div class="conf-authors">Nuoya Chen, Fang-Chi Lu, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+            <div class="conf-venue">Association of Consumer Research Conference (ACR), Denver, CO (October 2022)</div>
+        </div>
+
+        <div class="year-divider">2019</div>
+
+        <div class="conf-item">
+            <div class="conf-title">To Err is Human: Tolerate Humans instead of Machines in Service Failure</div>
+            <div class="conf-authors">Nuoya Chen, Smaraki Mohanty, and <span class="me">Jinfeng Jiao</span></div>
+            <div class="conf-venue">Association of Consumer Research Conference (ACR), Atlanta, GA (October 2019)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Villains are Lonely Too! How Loneliness Influence Consumers&rsquo; Preference for Superhero and Supervillain Products</div>
+            <div class="conf-authors">Sirajul Shibly and <span class="me">Jinfeng Jiao</span></div>
+            <div class="conf-venue">Association of Consumer Research Conference (ACR), Atlanta, GA (October 2019)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Consumer Engagement after Moral Transgressions</div>
+            <div class="conf-authors">Bingyan Hu, <span class="me">Jinfeng Jiao</span>, and Jing Wang</div>
+            <div class="conf-venue">Association of Consumer Research Conference (ACR), Atlanta, GA (October 2019)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">A Picture Is Not Worth a Thousand Words and More Is Not Always Better: Numeral Communication through Texts, Pictures and Their Combination</div>
+            <div class="conf-authors">Nuoya Chen, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+            <div class="conf-venue">Association of Consumer Research Conference (ACR), Atlanta, GA (October 2019)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Loneliness and Preference for Product Shape</div>
+            <div class="conf-authors">Nuoya Chen, <span class="me">Jinfeng Jiao</span>, and Xiucheng Fan</div>
+            <div class="conf-venue">Association of Consumer Research Conference (ACR), Atlanta, GA (October 2019)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">More Economic Value or Just the Face Value: Errors in Computation by Consumers while Making a Purchase Decision</div>
+            <div class="conf-authors">Smaraki Mohanty and <span class="me">Jinfeng Jiao</span></div>
+            <div class="conf-venue">American Marketing Association (AMA), Chicago, IL (August 2019)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">To Err is Human: Tolerate Humans instead of Machines in Service Failure</div>
+            <div class="conf-authors">Nuoya Chen, Smaraki Mohanty, and <span class="me">Jinfeng Jiao</span></div>
+            <div class="conf-venue">SERVSIG&rsquo;s Got Talent, American Marketing Association (AMA), Chicago, IL (October 2019)</div>
+        </div>
+
+        <div class="year-divider">2018</div>
+
+        <div class="conf-item">
+            <div class="conf-title">I Need a Hero: Loneliness and Preference for Superhero Products</div>
+            <div class="conf-authors">Sirajul Shibly and <span class="me">Jinfeng Jiao</span></div>
+            <div class="conf-venue">Association of Consumer Research Conference (ACR), Dallas, TX (October 2018)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Should Companies Encourage Competition In Prosocial Crowdsourcing Platform? Empirical Investigations Of How Competition Outcomes Affect Prosocial Behaviors</div>
+            <div class="conf-authors">Yilong Zheng, Qi Wang, and <span class="me">Jinfeng Jiao</span></div>
+            <div class="conf-venue">Annual ISMS Marketing Science Conference, Philadelphia, PA (June 2018)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Purchase Propensity of Immoral Consumer: A Coping Perspective</div>
+            <div class="conf-authors">Bingyan Hu, <span class="me">Jinfeng Jiao</span>, and Jing Wang</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), Dallas, TX (February 2018)</div>
+        </div>
+
+        <div class="year-divider">2017</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Loneliness and Moral Identity</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
+            <div class="conf-venue">Association for Consumer Research Conference (ACR), San Diego, CA (October 2017)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Power, Economic Situation and Financial Risk Taking</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Fang-Chi Lu</div>
+            <div class="conf-venue">Association for Consumer Research Conference (ACR), San Diego, CA (October 2017)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Fluency Leads to Overconfidence in Decision Making</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Fang-Chi Lu</div>
+            <div class="conf-venue">Association for Consumer Research Conference (ACR), San Diego, CA (October 2017)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Pride and Dishonesty &mdash; Why does Authentic Pride Lead to More Dishonesty?</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Gary Gaeth</div>
+            <div class="conf-venue">Association for Consumer Research Conference (ACR), San Diego, CA (October 2017)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">The Moderating Roles of Brand Personality and Argument Quality on Brand Attitude</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Irwin Levin, and Gary Gaeth</div>
+            <div class="conf-venue">Journal of Academy of Marketing Science Summer Conference on D3, Beijing (June 2017)</div>
+        </div>
+
+        <div class="year-divider">2016</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Power, Economic Situation and Financial Risk Taking</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Fang-Chi Lu</div>
+            <div class="conf-venue">Society for Judgment and Decision Making Conference (SJDM), Boston, MA (November 2016)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">The Desire to Spend: It&rsquo;s Not Only about How Much Money You Earned, But Also How You Earned It</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Bingyan Hu, and Jing Wang</div>
+            <div class="conf-venue">Society for Judgment and Decision Making Conference (SJDM), Boston, MA (November 2016)</div>
+        </div>
+
+        <div class="year-divider">2015</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Continue or Give Up? How Publicity and Self-Monitoring Influence Goal Persistence</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Yael Zemack-Rugar</div>
+            <div class="conf-venue">Association for Consumer Research Conference (ACR), New Orleans, LA (October 2015)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Loneliness and Moral Identity</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
+            <div class="conf-venue">Association for Consumer Research Asia-Pacific Conference (AP-ACR), Hong Kong (June 2015)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Continue or Give Up? How Publicity and Self-Monitoring Influence Goal Persistence</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Yael Zemack-Rugar</div>
+            <div class="conf-venue">Association for Consumer Research Asia-Pacific Conference (AP-ACR), Hong Kong (June 2015)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Pride and Licensing Effects in Indulgence and Morality</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Gary Gaeth</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), Phoenix, AZ (February 2015)</div>
+        </div>
+
+        <div class="year-divider">2014</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Pride and Licensing Effects: When Being Good Gives Us Permission to be a Little Bad</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Cathy Cole, and Gary Gaeth</div>
+            <div class="conf-venue">Association for Consumer Research North American Conference (ACR), Baltimore, MD (October 2014)</div>
+            <div class="conf-note">Section Chair: Licensing Effects</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Self-regulation Effectiveness and Goal Persistence in a Social Media World</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Cathy Cole</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), Miami, FL (March 2014)</div>
+        </div>
+
+        <div class="year-divider">2013</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Loneliness and Moral Judgment &mdash; Does Loneliness Make Moral Judgment More Permissible?</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
+            <div class="conf-venue">Association for Consumer Research North American Conference (ACR), Chicago, IL (October 2013)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">The Effects of Goal Publicity, Feedback and Attribution on Goal Persistence in Social Media World</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Cathy Cole</div>
+            <div class="conf-venue">Advertising and Consumer Psychology Conference (ACP), San Diego, CA (June 2013)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">The Effect of Loneliness on Product/Service Failure Attribution</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Jing Wang</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), San Antonio, TX (February 2013)</div>
+        </div>
+
+        <div class="year-divider">2012</div>
+
+        <div class="conf-item">
+            <div class="conf-title">I Love My Brands, But Not Yours &mdash; How Brand Personality and Self-Construal Influence Consumer-Brand Relationship</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Irwin Levin</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), Las Vegas, NV (February 2012)</div>
+        </div>
+
+        <div class="year-divider">2011</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Emotional Response to Goal Failure and Goal Commitment</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Irwin Levin</div>
+            <div class="conf-venue">Society for Judgment and Decision Making Conference (SJDM), Seattle, WA (November 2011)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Brand Personality, Self-Construal and Consumer Decision Making</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Irwin Levin</div>
+            <div class="conf-venue">Society for Judgment and Decision Making Conference (SJDM), Seattle, WA (November 2011)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">The Relationship between Brand Personality and Self Construal</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Irwin Levin</div>
+            <div class="conf-venue">Association for Consumer Research North American Conference (ACR), St. Louis, MO (October 2011)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">My Brand is Different from Your Brand &mdash; Individual Difference and Brand Personality</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Irwin Levin</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), Atlanta, GA (February 2011)</div>
+        </div>
+
+        <div class="year-divider">2010</div>
+
+        <div class="conf-item">
+            <div class="conf-title">Negative Dimensions of Brand Personality</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span> and Jane Machin</div>
+            <div class="conf-venue">Association for Consumer Research North American Conference (ACR), Jacksonville, FL (October 2010)</div>
+        </div>
+
+        <div class="conf-item">
+            <div class="conf-title">Uncertainty, Negative Advertising, Decision Making and Satisfaction: Will Uncertainty Lead to a Higher Satisfaction?</div>
+            <div class="conf-authors"><span class="me">Jinfeng Jiao</span>, Kent Nakamoto, and Jane Machin</div>
+            <div class="conf-venue">Society for Consumer Psychology Conference (SCP), St. Petersburg, FL (February 2010)</div>
+        </div>
+
+    </ul>
+
     <div class="footer">
         &copy; 2026 Jinfeng (Jenny) Jiao &bull; Built with GitHub Pages
     </div>
